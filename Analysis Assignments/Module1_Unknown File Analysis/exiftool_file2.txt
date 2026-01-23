@@ -1,0 +1,136 @@
+======== file2
+ExifTool Version Number         : 13.36
+File Name                       : file2
+Directory                       : .
+File Size                       : 3.8 MB
+File Modification Date/Time     : 2020:07:15 23:48:29-04:00
+File Access Date/Time           : 2026:01:23 04:08:52-05:00
+File Inode Change Date/Time     : 2026:01:23 04:08:51-05:00
+File Permissions                : -rw-------
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+Exif Byte Order                 : Big-endian (Motorola, MM)
+Make                            : Apple
+Camera Model Name               : iPhone 7
+Orientation                     : Rotate 180
+X Resolution                    : 72
+Y Resolution                    : 72
+Resolution Unit                 : inches
+Software                        : 11.4
+Modify Date                     : 2018:06:16 12:27:21
+Y Cb Cr Positioning             : Centered
+Exposure Time                   : 1/2740
+F Number                        : 1.8
+Exposure Program                : Program AE
+ISO                             : 20
+Exif Version                    : 0221
+Date/Time Original              : 2018:06:16 12:27:21
+Create Date                     : 2018:06:16 12:27:21
+Components Configuration        : Y, Cb, Cr, -
+Shutter Speed Value             : 1/2740
+Aperture Value                  : 1.8
+Brightness Value                : 10.63291319
+Exposure Compensation           : 0
+Metering Mode                   : Multi-segment
+Flash                           : Off, Did not fire
+Focal Length                    : 4.0 mm
+Subject Area                    : 2015 1511 2217 1330
+Maker Note Version              : 9
+Run Time Flags                  : Valid
+Run Time Value                  : 37076571519000
+Run Time Scale                  : 1000000000
+Run Time Epoch                  : 0
+AE Stable                       : Yes
+AE Target                       : 166
+AE Average                      : 170
+AF Stable                       : Yes
+Acceleration Vector             : 0.9894949495 -0.01659130968 -0.04987218011
+Focus Distance Range            : 0.48 - 0.74 m
+Content Identifier              : 60405859-A93C-4B8A-99F2-6A19522FF8C4
+Image Capture Type              : ProRAW
+Live Photo Video Index          : 0
+Photos App Feature Flags        : 0
+Sub Sec Time Original           : 381
+Sub Sec Time Digitized          : 381
+Flashpix Version                : 0100
+Color Space                     : Uncalibrated
+Exif Image Width                : 4032
+Exif Image Height               : 3024
+Sensing Method                  : One-chip color area
+Scene Type                      : Directly photographed
+Exposure Mode                   : Auto
+White Balance                   : Auto
+Focal Length In 35mm Format     : 28 mm
+Scene Capture Type              : Standard
+Lens Info                       : 3.99mm f/1.8
+Lens Make                       : Apple
+Lens Model                      : iPhone 7 back camera 3.99mm f/1.8
+GPS Latitude Ref                : North
+GPS Longitude Ref               : East
+GPS Altitude Ref                : Above Sea Level
+GPS Time Stamp                  : 10:27:21
+GPS Speed Ref                   : km/h
+GPS Speed                       : 0
+GPS Img Direction Ref           : True North
+GPS Img Direction               : 114.035461
+GPS Dest Bearing Ref            : True North
+GPS Dest Bearing                : 114.035461
+GPS Date Stamp                  : 2018:06:16
+GPS Horizontal Positioning Error: 5 m
+Compression                     : JPEG (old-style)
+Thumbnail Offset                : 2150
+Thumbnail Length                : 11428
+Profile CMM Type                : Apple Computer Inc.
+Profile Version                 : 4.0.0
+Profile Class                   : Display Device Profile
+Color Space Data                : RGB
+Profile Connection Space        : XYZ
+Profile Date Time               : 2017:07:07 13:22:32
+Profile File Signature          : acsp
+Primary Platform                : Apple Computer Inc.
+CMM Flags                       : Not Embedded, Independent
+Device Manufacturer             : Apple Computer Inc.
+Device Model                    : 
+Device Attributes               : Reflective, Glossy, Positive, Color
+Rendering Intent                : Perceptual
+Connection Space Illuminant     : 0.9642 1 0.82491
+Profile Creator                 : Apple Computer Inc.
+Profile ID                      : ca1a9582257f104d389913d5d1ea1582
+Profile Description             : Display P3
+Profile Copyright               : Copyright Apple Inc., 2017
+Media White Point               : 0.95045 1 1.08905
+Red Matrix Column               : 0.51512 0.2412 -0.00105
+Green Matrix Column             : 0.29198 0.69225 0.04189
+Blue Matrix Column              : 0.1571 0.06657 0.78407
+Red Tone Reproduction Curve     : (Binary data 32 bytes, use -b option to extract)
+Chromatic Adaptation            : 1.04788 0.02292 -0.0502 0.02959 0.99048 -0.01706 -0.00923 0.01508 0.75168
+Blue Tone Reproduction Curve    : (Binary data 32 bytes, use -b option to extract)
+Green Tone Reproduction Curve   : (Binary data 32 bytes, use -b option to extract)
+Image Width                     : 4032
+Image Height                    : 3024
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:2:0 (2 2)
+Run Time Since Power Up         : 10:17:57
+Aperture                        : 1.8
+Image Size                      : 4032x3024
+Megapixels                      : 12.2
+Scale Factor To 35 mm Equivalent: 7.0
+Shutter Speed                   : 1/2740
+Create Date                     : 2018:06:16 12:27:21.381
+Date/Time Original              : 2018:06:16 12:27:21.381
+Thumbnail Image                 : (Binary data 11428 bytes, use -b option to extract)
+GPS Altitude                    : 368.1 m Above Sea Level
+GPS Date/Time                   : 2018:06:16 10:27:21Z
+GPS Latitude                    : 50 deg 44' 59.05" N
+GPS Longitude                   : 19 deg 16' 26.45" E
+Circle Of Confusion             : 0.004 mm
+Field Of View                   : 65.5 deg
+Focal Length                    : 4.0 mm (35 mm equivalent: 28.0 mm)
+GPS Position                    : 50 deg 44' 59.05" N, 19 deg 16' 26.45" E
+Hyperfocal Distance             : 2.07 m
+Light Value                     : 15.4
+Lens ID                         : iPhone 7 back camera 3.99mm f/1.8
+    2 image files read
