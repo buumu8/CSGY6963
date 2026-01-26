@@ -7,7 +7,7 @@
 - sha1sum: c3ce322dc9be813e2295ac9bf1ff78b8d3c45715
 - sha256sum: 03e3ef3c1e28b16889b6e254f2489834782ef598d2e1847d389bef3a
 - Date/Time Original: 2012-02-08_12:05:14
-- ExifTool Version Number: 13.36
+- Exif Version: 0221 => 2.21
 - GPS Position: 29 deg 56' 57.60" N, 90 deg 4' 40.20" W (New Orleans, Louisiana, USA)
 - Camera Model Name : iPhone 4S
 - `hexdump -C -n 4 file1` => ff d8 ff e1 => JPEG magic numbers (Big Endian)
