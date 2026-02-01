@@ -1,0 +1,18 @@
+Module 1: Required Readings
+The following readings are required for successful completion of Module 1:
+
+Pollitt, M. (2010). A history of digital forensics. In K. P. Chow & S. Shenoi (Eds.), Advances in digital forensics VI (pp. 3-15). International Federation for Information Processing.
+
+Vincze, E. A. (2016). Challenges in digital forensics. Police Practice and Research, 17(2), 183-194.
+
++++++++++++++++++++++++++++
+
+Module 2: Required Readings
+The following readings are required for successful completion of Module 2:
+
+Forensic Images: For Your Viewing Pleasure - Sally Vandeven
+SANS Institute
+
+Advances in Forensic Data Acquisition - Felix Freiling, Tobias Groß, Tobias Latzo, Tilo M¨uller, and Ralph Palutke
+
+++++++++++++++++++++++++++
