@@ -28,3 +28,19 @@ by Cliff Stoll
     - All fine
 - a user called Hunter didn't have a valid billing adress.
 - Someone had screwed up when adding a user to our system
+- 75 cents problem
+    - code review
+    - log
+
+# 2
+- his lab access control using only password
+- wyvern is not a typical creature
+- guest / guest credentials lead to public files access
+- privilege user (able to read) vs. superuser
+- Someone breaks into our system, finds the master keys, grants himself privileges, and becomes a super-user hacker. Who? How? From where? And, mostly why?
+
+# 3
+- Marv Atchley: the new boss
+- Roy Kerth (55): the division head - hate computing
+- Paul Murray: cables guy
+- keylogger? on 50 terminals (borrowed)
