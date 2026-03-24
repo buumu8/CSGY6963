@@ -1,0 +1,30 @@
+# The Cuckoo's egg
+by Cliff Stoll
+
+# Acknowledgements
+- How do you spread the word when a computer has a security hole?
+
+# 1
+- not a computer wizard - just an astronomer
+- prefer unventilated office - can sleep without eyes
+- neighbors offices: Wayne Grave and Dave Cleveland (System Engineer)
+- Wayne likes Vax computers
+- Dave likes others
+- 4000 employees -> 1000 uses main computers
+- 1000 accounts was tallied daily, and ledgers kept inside the computer...our bookkeeping had to be accurate, so we kept track of every page printed, every block of disk space, and every minute of processor time. A separate computer gathered these statistics and sent monthly bills to laboratory departments. => A LOG/ SIEM??
+- accounting program -> unbalance books
+- two independent accounting systems
+    - the ordinary unix accounting software just stored the timestamped records into a file
+    - 2nd accounting system which kept more detailed records of who was using the computer.
+- Summer student hodgepodge
+    - 4 steps
+    - output two accounting files, kept in parallel by different programs, ought to give the same answer
+    - culprit was the round-off error
+    - proof this by analyzing how the programs worked, or by testing them with different data.
+- Cliff wrote analysis program
+    - First program gave valid result
+    - Second program also fine
+    - Third program also fine
+    - All fine
+- a user called Hunter didn't have a valid billing adress.
+- Someone had screwed up when adding a user to our system
