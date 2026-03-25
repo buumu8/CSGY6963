@@ -1,0 +1,11 @@
+# Casts (Order By appearance)
+- Cliff Stoll - Main Protagonist
+- Wayne Graves - Colleague (VAX)
+- Dave Cleveland - Colleague (UNIX)
+- Joe Sventek - away in England now
+- Martha - Girlfriend
+- Marv Atchley - New boss
+- Roy Kerth - Division Head
+- Ron vivier - Tymnet
+- Aletha Owens - Lab's attorney
+- Fred Wyniken - FBI Special Agent

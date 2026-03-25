@@ -59,3 +59,25 @@ by Cliff Stoll
 - the boss shut down all network connections for the day and demanded the capture of the culprits by any means.
 
 # 6
+- Three weeks to catch the intruder
+- Dave help implement Watchdog program in C
+- deploy the software on an untouch system
+- honeytrap?? (no)
+- hacker logged in 
+    - listed active users
+    - scanned running processes (ps -axu usually but hacker use ps -eafg)
+    - used rlogin  command
+    - sured no one watching him
+    - listed password file (encrypted)
+    - failed priviledge escalation
+- almost forgot to contact Tymnet
+- Found hackers in Oakland (just 3miles shy from Berkeley)
+
+# 7
+- consulted with FBI - failed
+- consulted with District Attorney - ongoing
+- Dave suggested our culprit was not from Berkeley
+- Back then there were no shadow files. So all encrypted passwords still stored inside /etc/password
+- Wayne seriously thought there was no way that anyone could decrypt those passwords (what about dictionary attack?)
+
+# 8
