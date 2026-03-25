@@ -44,3 +44,18 @@ by Cliff Stoll
 - Roy Kerth (55): the division head - hate computing
 - Paul Murray: cables guy
 - keylogger? on 50 terminals (borrowed)
+
+# 4
+- Found communications over Tymnet, a no noise interconnected system.
+- hacker got privilege escaltion (analogous to cuckoo'egg hatched)
+- using a cron job? (atrun)
+- using a flaw in Gnu-Emacs editor (made by Richard Stallman)
+- Cliff watch every steps to keylogging.
+- hacker tried to lateral movements by exposed username/password on client emails
+
+# 5
+- speculations on scope of damages by attacker
+- either viruses, logic bomb etc.
+- the boss shut down all network connections for the day and demanded the capture of the culprits by any means.
+
+# 6
