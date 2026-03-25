@@ -9,3 +9,7 @@
 - Ron vivier - Tymnet
 - Aletha Owens - Lab's attorney
 - Fred Wyniken - FBI Special Agent
+- Chuck McNatt - Anniston Unix Wizard
+- Claudia - a roommate
+- Lee Cheng - a Pac Bell's bloodhound
+- Sandy Merola - Roy Keith's sidekick

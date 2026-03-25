@@ -81,3 +81,26 @@ by Cliff Stoll
 - Wayne seriously thought there was no way that anyone could decrypt those passwords (what about dictionary attack?)
 
 # 8
+- cross to Milnet
+- Unix -> Internet -> Milnet (DoD's network)
+- Army base in Anniston, Alabama
+- Hunter was there for months 
+- He got privilege escaltion using GNU-EMAC as well
+- He used Hedges as password
+- Cliff tossed around H words to find hunter's real identity
+
+# 9
+- another suspects?
+- 6 figures password - a very bad one for the present day
+- the computer hangs up after a few log-in failures.
+- Attacker used Kermit, a single standard to exchange files
+- Attacker inserted a trojan horse to acquire user's passwords as a background task
+- Still, hacker used AT&T Unix
+- His attempt failed
+- As of now, the suspect was either from Alabama or Oakland
+
+# 10
+- Lee Cheng @ Pac Bell call trace - still waiting for court order
+- Sandy episodes with the polices
+
+# 11
