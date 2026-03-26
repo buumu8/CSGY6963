@@ -1,10 +1,13 @@
 # The Cuckoo's egg
+
 by Cliff Stoll
 
 # Acknowledgements
+
 - How do you spread the word when a computer has a security hole?
 
 # 1
+
 - not a computer wizard - just an astronomer
 - prefer unventilated office - can sleep without eyes
 - neighbors offices: Wayne Grave and Dave Cleveland (System Engineer)
@@ -14,25 +17,26 @@ by Cliff Stoll
 - 1000 accounts was tallied daily, and ledgers kept inside the computer...our bookkeeping had to be accurate, so we kept track of every page printed, every block of disk space, and every minute of processor time. A separate computer gathered these statistics and sent monthly bills to laboratory departments. => A LOG/ SIEM??
 - accounting program -> unbalance books
 - two independent accounting systems
-    - the ordinary unix accounting software just stored the timestamped records into a file
-    - 2nd accounting system which kept more detailed records of who was using the computer.
+  - the ordinary unix accounting software just stored the timestamped records into a file
+  - 2nd accounting system which kept more detailed records of who was using the computer.
 - Summer student hodgepodge
-    - 4 steps
-    - output two accounting files, kept in parallel by different programs, ought to give the same answer
-    - culprit was the round-off error
-    - proof this by analyzing how the programs worked, or by testing them with different data.
+  - 4 steps
+  - output two accounting files, kept in parallel by different programs, ought to give the same answer
+  - culprit was the round-off error
+  - proof this by analyzing how the programs worked, or by testing them with different data.
 - Cliff wrote analysis program
-    - First program gave valid result
-    - Second program also fine
-    - Third program also fine
-    - All fine
+  - First program gave valid result
+  - Second program also fine
+  - Third program also fine
+  - All fine
 - a user called Hunter didn't have a valid billing adress.
 - Someone had screwed up when adding a user to our system
 - 75 cents problem
-    - code review
-    - log
+  - <code review>
+  - <log>
 
 # 2
+
 - his lab access control using only password
 - wyvern is not a typical creature
 - guest / guest credentials lead to public files access
@@ -40,12 +44,14 @@ by Cliff Stoll
 - Someone breaks into our system, finds the master keys, grants himself privileges, and becomes a super-user hacker. Who? How? From where? And, mostly why?
 
 # 3
+
 - Marv Atchley: the new boss
 - Roy Kerth (55): the division head - hate computing
 - Paul Murray: cables guy
 - keylogger? on 50 terminals (borrowed)
 
 # 4
+
 - Found communications over Tymnet, a no noise interconnected system.
 - hacker got privilege escaltion (analogous to cuckoo'egg hatched)
 - using a cron job? (atrun)
@@ -54,26 +60,29 @@ by Cliff Stoll
 - hacker tried to lateral movements by exposed username/password on client emails
 
 # 5
+
 - speculations on scope of damages by attacker
 - either viruses, logic bomb etc.
 - the boss shut down all network connections for the day and demanded the capture of the culprits by any means.
 
 # 6
+
 - Three weeks to catch the intruder
 - Dave help implement Watchdog program in C
 - deploy the software on an untouch system
 - honeytrap?? (no)
-- hacker logged in 
-    - listed active users
-    - scanned running processes (ps -axu usually but hacker use ps -eafg)
-    - used rlogin  command
-    - sured no one watching him
-    - listed password file (encrypted)
-    - failed priviledge escalation
+- hacker logged in
+  - listed active users
+  - scanned running processes (ps -axu usually but hacker use ps -eafg)
+  - used rlogin command
+  - sured no one watching him
+  - listed password file (encrypted)
+  - failed priviledge escalation
 - almost forgot to contact Tymnet
 - Found hackers in Oakland (just 3miles shy from Berkeley)
 
 # 7
+
 - consulted with FBI - failed
 - consulted with District Attorney - ongoing
 - Dave suggested our culprit was not from Berkeley
@@ -81,15 +90,17 @@ by Cliff Stoll
 - Wayne seriously thought there was no way that anyone could decrypt those passwords (what about dictionary attack?)
 
 # 8
+
 - cross to Milnet
 - Unix -> Internet -> Milnet (DoD's network)
 - Army base in Anniston, Alabama
-- Hunter was there for months 
+- Hunter was there for months
 - He got privilege escaltion using GNU-EMAC as well
 - He used Hedges as password
 - Cliff tossed around H words to find hunter's real identity
 
 # 9
+
 - another suspects?
 - 6 figures password - a very bad one for the present day
 - the computer hangs up after a few log-in failures.
@@ -100,7 +111,24 @@ by Cliff Stoll
 - As of now, the suspect was either from Alabama or Oakland
 
 # 10
+
 - Lee Cheng @ Pac Bell call trace - still waiting for court order
 - Sandy episodes with the polices
 
 # 11
+
+- Was it entirely from outside? Not an insider job?
+- first phone traced - failed
+- Hacker alerted by sysops (Paranoid)
+- 5906MCLN (Virginia)
+- Hacker was there for two hours before Cliff was alerted
+- The hacker used several others account before Sventek
+  - Elissa Mark (sabbatical) - hacker used same Gnu-Emacs trick
+  - Rodger Goran (long departed - password erased)
+  - Whiteberg (long departed)
+- Hacker used accounts that hadn't been used in a long time.
+- <Unused accounts>
+- Hack can get pass DBS Trapdoor encryption
+- <Robbing the dead> : stole old accounts that weren't used anymore
+
+# 12

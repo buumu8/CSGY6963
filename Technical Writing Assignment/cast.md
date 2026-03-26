@@ -1,4 +1,5 @@
 # Casts (Order By appearance)
+
 - Cliff Stoll - Main Protagonist
 - Wayne Graves - Colleague (VAX)
 - Dave Cleveland - Colleague (UNIX)
@@ -13,3 +14,5 @@
 - Claudia - a roommate
 - Lee Cheng - a Pac Bell's bloodhound
 - Sandy Merola - Roy Keith's sidekick
+- Cliff's sister - Works for Navy
+- Elissa Mark - on Sabbatical
