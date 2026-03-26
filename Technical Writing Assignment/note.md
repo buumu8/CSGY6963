@@ -132,3 +132,20 @@ by Cliff Stoll
 - <Robbing the dead> : stole old accounts that weren't used anymore
 
 # 12
+- Arpanet = Milnet (Military) + Arpanet (University Research)
+- Gateway let traffic flow between them
+- Hacker searched White Sands (WSMR)
+- Hacker tried guessing passwords as guest, visitor, root, system
+- Nancy suggested to talk with Air Force Office of Special Investigations
+- Conference with Airforce Special Officers
+
+# 13
+- 5906MCLN line 427
+- to confirm with a short drop-out
+- They traced the right line in Virginia, but had to wait for the phone number
+
+# 14
+- hacker switched between accounts and search through mails
+- hacker then telnet to NIC again and whois CIA
+- Talked with one of the listed CIA
+- 

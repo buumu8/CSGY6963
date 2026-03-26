@@ -16,3 +16,9 @@
 - Sandy Merola - Roy Keith's sidekick
 - Cliff's sister - Works for Navy
 - Elissa Mark - on Sabbatical
+- Nancy Fischer - NIC officer
+- Jim Christy - AFOSI
+- Major Steve Rudd - Defense Communications Agency
+- Chris McDonald - a civilian working for the missile range (White Sands)
+- Edsel - AT&T guy
+- Ed Manning
