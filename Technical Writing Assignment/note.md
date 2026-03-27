@@ -160,3 +160,25 @@ by Cliff Stoll
 - Dead ends are illusory. When did you ever let a 'Do Not Enter' sign keep you away from anything? Go around the brick walls. When you can't go around, climb over or dig under. Just don't give up!
 
 # 17
+- count time to distance
+- may be from the moon
+
+# 18
+- shared with a guy from Stanford
+- Stanford Hacker news exposed
+- Anniston couldn't wait any more time, they changed passwords but forgot one
+- Hacker kept thier track on a .d file
+
+# 19
+- it's close to halloween
+- hacker changed passwords one by one to lblhack.
+- turned out jaeger was a German word for Hunter
+- Benson and Hedges were cigarette brand
+
+# 20 
+- it's a Halloween
+- Breaking into a California computer isn't a crime in Virginia
+- Not the same hacker that attacked Stanford (judged by the search term: Pink Floyd)
+- The hacker wasn't from the West Coast (Stanford hacker news was in the West Coast)
+- hacker went telnet to Elxsi, with uucp/uucp (priviledge)
+- he wrote a pager program 

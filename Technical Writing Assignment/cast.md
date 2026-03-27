@@ -28,3 +28,8 @@
 - Ken Crepea - SRI inc. 
 - Karen Sollins - MIT
 - Lloyd Bellknap - Berkeley electronic technicians
+- Dan Kolkowitz - MIT
+- Bruce Bauer - Berkely Police
+- Maggie Morley - Stanford Library Scrabble Champ?
+- Rick Carr - DOE manager of computer security for unclassified computers
+- Zeke Hanson - NCSC desk officer
