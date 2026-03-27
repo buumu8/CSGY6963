@@ -21,4 +21,10 @@
 - Major Steve Rudd - Defense Communications Agency
 - Chris McDonald - a civilian working for the missile range (White Sands)
 - Edsel - AT&T guy
-- Ed Manning
+- Ed Manning - CIA
+- Dennis Hall - Enemy of computer centers
+- Greg Fennel - CIA's computer jockey
+- Luie Alvarez - Inventor, physicist, and Nobel Laureate
+- Ken Crepea - SRI inc. 
+- Karen Sollins - MIT
+- Lloyd Bellknap - Berkeley electronic technicians

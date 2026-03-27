@@ -148,4 +148,15 @@ by Cliff Stoll
 - hacker switched between accounts and search through mails
 - hacker then telnet to NIC again and whois CIA
 - Talked with one of the listed CIA
-- 
+
+# 15
+- CIA came
+- The attacker was accustomed to AT7T Unix, so he's not from around Berkeley. Perhaps he's a high school student. He's paranoid, always looking over his shoulder, yet patient, and not very creative.
+- Dockmaster was run by the NSA
+- CIA saw the severity of the situation but couldn't do anything.
+
+# 16
+- Don't try to be a cop, be a scientist. Research the connections, the techniques, the holes. Apply physical principles. Find new methods to solve problems. Compile statistics, publish your results, and only trust what you can prove. But don't exclude improbable solutions-keep your mind open.
+- Dead ends are illusory. When did you ever let a 'Do Not Enter' sign keep you away from anything? Go around the brick walls. When you can't go around, climb over or dig under. Just don't give up!
+
+# 17
