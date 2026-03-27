@@ -14,10 +14,10 @@
 - Claudia - a roommate
 - Lee Cheng - a Pac Bell's bloodhound
 - Sandy Merola - Roy Keith's sidekick
-- Cliff's sister - Works for Navy
+- Jeanie - Cliff's sister - Works for Navy
 - Elissa Mark - on Sabbatical
 - Nancy Fischer - NIC officer
-- Jim Christy - AFOSI
+- Jim Christy - AFOSI aka Airforce Narc
 - Major Steve Rudd - Defense Communications Agency
 - Chris McDonald - a civilian working for the missile range (White Sands)
 - Edsel - AT&T guy
@@ -33,3 +33,6 @@
 - Maggie Morley - Stanford Library Scrabble Champ?
 - Rick Carr - DOE manager of computer security for unclassified computers
 - Zeke Hanson - NCSC desk officer
+- Jerry Nelson - astronomer pal
+- Terry Mast - astronomer pal
+- Mike Gibbons - FBI

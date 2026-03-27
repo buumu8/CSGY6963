@@ -182,3 +182,23 @@ by Cliff Stoll
 - The hacker wasn't from the West Coast (Stanford hacker news was in the West Coast)
 - hacker went telnet to Elxsi, with uucp/uucp (priviledge)
 - he wrote a pager program 
+
+
+# 22
+- at the library
+- law regulating telephone traces
+- 2 astronomer pals suggested call rall combination of number
+- Mitre Incorporated at 703/448-1060
+- Mitre in Massachusetts but also had a branch in Virginia. McLean, Virginia
+- The CIA headquarter was in McLean
+
+# 23
+- called CIA, FIB again, not good
+- called Air Force, great
+- Airforce narc called back
+
+# 24
+- Stanford hacker was a high school student name Knute Sears
+- Cliff had a hunch to break into MITRE
+
+# 25
