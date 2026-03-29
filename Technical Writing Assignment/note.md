@@ -202,3 +202,31 @@ by Cliff Stoll
 - Cliff had a hunch to break into MITRE
 
 # 25
+- connected via Mitre and to Berkeley
+- found that someone has set Trojan horse in the Mitre's Aerovax network
+- means hacker can be anywhere
+- checked Mitre's phone bills, using <correlation analysis> to compare phone calls, you look at things that occur close together in time, and try to find the probability that they're somehow connected.
+- Hacker broke into more than six, and possibly a dozen
+- Norfolk, Oak Ridge, Omaha, San Diego, Pasadena, Livermore, and Atlanta
+
+# 26
+- learned that hacker not only knew UNIX system well, he also knew how to break into Vax VMS systems
+- Vax-VMS default accounts
+    - SYSTEM/MANAGER
+    - FIELD/SERVICE
+    - USER/USER
+- so the hacker had experiences, not a high schooler
+- but he didn't know Berkeley Unix
+
+# 27
+- hacker came back for 2 minutes after quiet for a month
+
+# 28
+- analyzing hacker hack time
+- on average hacker showed up at noon, Pacific time. 
+- Was hacker from Europe?
+
+# 29
+- Had more proofs that hacker might hack from Europe
+
+# 30

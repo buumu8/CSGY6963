@@ -24,6 +24,7 @@
 - Ed Manning - CIA
 - Dennis Hall - Enemy of computer centers
 - Greg Fennel - CIA's computer jockey
+- Teejay - CIA
 - Luie Alvarez - Inventor, physicist, and Nobel Laureate
 - Ken Crepea - SRI inc. 
 - Karen Sollins - MIT
@@ -36,3 +37,7 @@
 - Jerry Nelson - astronomer pal
 - Terry Mast - astronomer pal
 - Mike Gibbons - FBI
+- Jerry Nelson - Telescope design team
+- Terry Mast - Telescope design team
+- Ray Lynch - Navy data center
+- Steve White - Tymnet International department
