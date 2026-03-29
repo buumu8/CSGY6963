@@ -47,3 +47,4 @@
 - Wolfgang Hoffman - Datex network manaager in Germany
 - Herr Staatsanwalt Von Vock - Bremen State Prosecutor
 - Maxine Howard - Blues singer
+- Chuck McParland - Bevatron particle accelerators lab

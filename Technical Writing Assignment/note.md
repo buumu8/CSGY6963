@@ -257,3 +257,15 @@ by Cliff Stoll
 - new year past
 - FBI agent was pulled out from the case
 - Cliff almost gave up
+- Pentagon's Optimis database - hacker searched about Nuclear
+
+# 37
+- Hacker visited Air Force Systems Command, Space Division using password Field/Service (a privileged account)
+- Hacker was from University of Karlsruhe, today
+- another failed traced to Hannover
+
+# 38
+- Bevatron lab hacked
+- Martha couldn't torelate this anymore
+
+# 39
