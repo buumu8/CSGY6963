@@ -230,3 +230,9 @@ by Cliff Stoll
 - Had more proofs that hacker might hack from Europe
 
 # 30
+- Hacker was traced back to West Germany
+
+# 31
+- Yet again, the hacker was traced back to Germany 
+
+# 32
