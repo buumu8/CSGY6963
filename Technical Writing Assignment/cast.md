@@ -41,3 +41,9 @@
 - Terry Mast - Telescope design team
 - Ray Lynch - Navy data center
 - Steve White - Tymnet International department
+- Bob Orr - scientist at the University of Toronto
+- Mike Muuss - Ballistic Research Laboratory
+- Howard Siegal - TRW signal processing facility ( a defense contracter )
+- Wolfgang Hoffman - Datex network manaager in Germany
+- Herr Staatsanwalt Von Vock - Bremen State Prosecutor
+- Maxine Howard - Blues singer

@@ -236,3 +236,24 @@ by Cliff Stoll
 - Yet again, the hacker was traced back to Germany 
 
 # 32
+- Listened to Canadian hacked experences
+- Fermilab in Illinois was hacked by German Chaos Club - Hagbard and Pengo
+- Stanford experienced similarity - Hagbard, Zombie, Pengo
+- Those hackers were vandals and proficient in VMS, not UNIX
+- Talked with FBI, CIA and NSA
+
+# 33
+- The address belongs to a computer in Bremen, a port city in northern Germany
+- The hacker hacked Ballistic and White sands too
+- The computer was at university of Bremen
+
+# 34
+- Dial-in from Hannover, not Bremen
+
+# 35
+- German wanted FBI order to issue search warrant
+
+# 36
+- new year past
+- FBI agent was pulled out from the case
+- Cliff almost gave up
