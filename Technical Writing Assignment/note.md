@@ -346,3 +346,24 @@ by Cliff Stoll
 - no one responsible
 
 # 46
+- Fight with Laurie
+- tell people the truth, and they'll respect your need for secrecy
+- Steve White visited
+
+# 47
+- Guess Password (Bruteforce)
+- <Password Cracking> using a dictionary
+- He could find anyone's password, so long as it was an English word
+    - would take a day for Vax
+    - a month for IBM
+    - an hour for Cray supercomputer 
+- Cliff knew hacker type of machine by the cracking time
+
+# 48
+- meeting at NSA and CIA
+
+# 49
+- a letter arrived from Pittsburgh
+- Cliff sister pointed that the name of sender was hungarian.
+
+# 50

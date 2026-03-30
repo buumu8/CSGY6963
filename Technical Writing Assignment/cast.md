@@ -56,3 +56,8 @@
 - Guss Mundy - colonel from Defense Communication Agency
 - Bob Morris - the chief scientist at the Computer Security Center
 - Harry Daniels - assistant director of NSA
+- Laurie - Martha friend
+- General John Paul Hyde - Joints Chiefs of Staff
+- Hank Mahooney - CIA deputy director
+- Bill Donneley - CIA assistant director
+- William Webster - director of the CIA
