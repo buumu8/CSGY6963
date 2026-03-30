@@ -26,7 +26,7 @@
 - Greg Fennel - CIA's computer jockey
 - Teejay - CIA
 - Luie Alvarez - Inventor, physicist, and Nobel Laureate
-- Ken Crepea - SRI inc. 
+- Ken Crepea - SRI inc.
 - Karen Sollins - MIT
 - Lloyd Bellknap - Berkeley electronic technicians
 - Dan Kolkowitz - MIT
@@ -48,3 +48,6 @@
 - Herr Staatsanwalt Von Vock - Bremen State Prosecutor
 - Maxine Howard - Blues singer
 - Chuck McParland - Bevatron particle accelerators lab
+- Ann Funk - Air Force OSI
+- Barbara Shaefer - an astronomer
+- Dianne Johnson, Field representative of DOE
