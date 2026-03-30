@@ -51,3 +51,8 @@
 - Ann Funk - Air Force OSI
 - Barbara Shaefer - an astronomer
 - Dianne Johnson, Field representative of DOE
+- Grant Kerr - field air force base in Utah
+- George Lane - FBI
+- Guss Mundy - colonel from Defense Communication Agency
+- Bob Morris - the chief scientist at the Computer Security Center
+- Harry Daniels - assistant director of NSA

@@ -336,3 +336,13 @@ by Cliff Stoll
 - hacker used backdoor password for the Ingres Database (Ingres/Ingres)
 
 # 44
+- Still waiting to catch the hacker
+- Slip a logic bomb into the development software <supply chain vulnerability?>
+- German police extended scope of this case
+
+# 45
+- a gathering
+- idea of clearinghouse
+- no one responsible
+
+# 46
