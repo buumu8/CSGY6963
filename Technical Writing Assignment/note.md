@@ -367,3 +367,17 @@ by Cliff Stoll
 - Cliff sister pointed that the name of sender was hungarian.
 
 # 50
+- Hacker looked for the X-preserve hole in the VI-editor - Patched a year before
+- 9 months elapse
+
+# 51
+- last accessed as Sventek
+
+# 52
+- finally after ten months
+- June 23, arrest warrants were issued
+- German Police busted hacker apartment
+- Changed Berkeley Tymnet passwords and patched the hole in the Gnu-Emacs editor
+- All users were asked to change password (one that's not in the dictionary)
+
+# 53
