@@ -381,3 +381,23 @@ by Cliff Stoll
 - All users were asked to change password (one that's not in the dictionary)
 
 # 53
+- Learned about hole in VMS
+- Chaos Club's relationship to the hacker?
+- I knew the whats and the hows. I wanted to know the who's and whys.
+
+# 54
+- the end of August marked a year first detected
+- it was two months after finally nailed him in Hannover
+- January marked six months since the hacker had been busted.
+- Press Conference at Berkeley
+
+# 55
+- The Chaos Club's story
+
+# 56
+- Closure
+
+# References
+- Cuckoo Egg
+- The KGB, the computer and me (1990)https://www.youtube.com/watch?v=vW8YBrH4Q6o
+- Stalking the Wily

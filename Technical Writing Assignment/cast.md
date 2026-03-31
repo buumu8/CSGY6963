@@ -62,3 +62,12 @@
 - Bill Donneley - CIA assistant director
 - William Webster - director of the CIA
 - Teresa Brecken - Petvax system manager
+- Darren Griffith - just joined Berkeley
+- Michael Sperber - visiting kid
+- Jochen Sperber - reporter in Northern Germany
+- The bad guys
+    - Markus Hess - our hacker
+    - Karl Koch - Hagbard (Hacker who hacked stanford)
+    - Hans Huebner - Pengo
+    - Dirk Brezinski - Siemens Programmer
+    - Peter Carl
